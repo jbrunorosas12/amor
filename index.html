@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi fosforito</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="login-container" id="loginContainer">
+        <div class="login-box">
+            <h1>Mi fosforito</h1>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="password">Contraseña:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <button type="submit" class="btn-login">Ingresar</button>
+            </form>
+            <p id="mensaje" class="mensaje"></p>
+        </div>
+    </div>
+
+    <div class="diary-container" id="diaryContainer" style="display: none;">
+        <video class="bg-video" autoplay muted loop>
+            <source src="videos/video1.mp4" type="video/mp4">
+        </video>
+        <div class="floating-notes">
+            <a href="pages/el-que-empezo-todo.html" class="floating-note note1">como empezó todo</a>
+            <a href="pages/razones.html" class="floating-note note4">Razones por la cual te quiero para toda la vida</a>
+            <a href="pages/un-poco-de-mi.html" class="floating-note note5">Un poco de mi</a>
+            <a href="pages/viajes.html" class="floating-note note6">Viajes</a>
+            <a href="pages/galeria.html" class="floating-note note7">Galería</a>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
